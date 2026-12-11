@@ -53,7 +53,7 @@ A Machine Learning project that analyzes health-related data to estimate diabete
 - Repository: `diabetes-prediction-ml`
 
 ---
-⭐ Passionate about AI, Machine Learning and Web Development.
+ Passionate about AI, Machine Learning and Web Development.
 -
 
 
@@ -61,8 +61,5 @@ A Machine Learning project that analyzes health-related data to estimate diabete
 
 Thanks for visiting my profile! 😊
 
-⭐ Keep Learning | Keep Building | Keep Growing
+ Keep Learning | Keep Building | Keep Growing
 
-Thanks for visiting my profile! 😊
-
-⭐ Keep Learning | Keep Building | Keep Growing
